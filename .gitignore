@@ -1,0 +1,14 @@
+.env
+.venv/
+data/
+__pycache__/
+test_days.csv
+*.parquet
+*.geojson
+*.csv
+!test_days.example.csv
+*.joblib
+*.html
+scan.txt
+structure.txt
+clean_for_github.py

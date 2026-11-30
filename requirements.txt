@@ -1,0 +1,15 @@
+trino
+pandas
+python-dotenv
+geopandas
+shapely
+pyproj
+pyarrow
+scipy
+folium
+streamlit
+streamlit-folium
+scikit-learn
+joblib
+networkx
+ortools
